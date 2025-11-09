@@ -23,6 +23,7 @@ import Account from './screens/Account';
 import Settings from './screens/Settings';
 import ChatInfo from './screens/ChatInfo';
 import Notices from './screens/Notices';
+import event from './screens/event';
 import Notes from './screens/Notes';
 import { auth } from './config/firebase';
 import { colors } from './config/constants';

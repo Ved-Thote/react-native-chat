@@ -2,10 +2,10 @@
   "name": "react-native-chat",
   "version": "1.0.0",
   "main": "./src/App.js",
-  "author": "Your Name",
+  "author": "Ved Thote",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/your-new-repo.git"
+    "url": "https://github.com/Ved-Thote/Clariflow.git"
   },
   "keywords": [
     "react-native",
